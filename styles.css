@@ -1,0 +1,328 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+}
+
+.head-menu {
+    border: 1px solid grey;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.head-center {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.head-shopping-item {
+    padding: 5px 5px;
+}
+
+.head-center-item {
+    padding: 10px 20px;
+    font-family: 'Ubuntu';
+    font-weight: bold;
+}
+
+.shopping-detail {
+    /* border: 1px solid greenyellow; */
+    width: 80%;
+    padding: 20px 5px;
+    margin: 30px 7%;
+} 
+
+.value-detail {
+    font-family: 'Ubuntu';
+    color: #888;
+}
+
+.cart-heading {        
+    /* border: 1px solid red; */
+    font-family: 'Ubuntu';
+    font-size: 20px;
+    font-weight: 1000;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.shopping-item-description {
+    /* border: 1px solid salmon; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;    
+}
+
+.shopping-item-detail {
+    background-color: white;    
+    margin: 20px;
+    padding: 10px;
+    width: 500px;
+    /* border: 1px solid palevioletred; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.shopping-rating {
+    /* border: 1px solid saddlebrown; */
+}
+
+.detail-options {
+    /* border: 1px solid mediumspringgreen; */
+    font-family: 'Ubuntu';
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.rate-items {
+    /* border: 1px solid mediumslateblue; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.rating-circles {
+    /* border: 1px solid mediumaquamarine; */
+    width: 120px;
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Space between circles */
+    padding: 10px;
+    /* margin-bottom: 25px; */
+}
+
+
+
+.dropdown-container {
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Space between label and select */
+    align-items: flex-start; /* Align label and select to the left */
+    width: 250px; /* Example width for the container */
+}
+
+.dropdown-container label {
+    font-weight: bold;
+    color: white;
+    font-size: 0.95em;
+}
+
+select {
+    /* --- Reset default browser styles --- */
+    -webkit-appearance: none; /* Safari and Chrome */
+    -moz-appearance: none;    /* Firefox */
+    appearance: none;         /* Standard */
+
+    /* --- Custom Styling --- */
+    height: 10%;
+    width: 80%; /* Make select fill its container */
+    padding: 10px 15px; /* Adjust padding to control size */
+    padding-right: 35px; /* Make space for the custom arrow */
+    font-size: 1em;
+    color: #fffcfc;
+    background-color: #ffffff; /* White background */
+    /* border: 2px solid #cccccc; Default border color (gray) */
+    border-radius: 8px;     /* Rounded corners */
+    cursor: pointer;
+    outline: none; /* Remove default blue/black focus outline */
+
+    /* --- Custom Arrow (Optional but recommended for consistency) --- */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23333' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center; /* Position the arrow */
+    background-size: 16px; /* Size of the arrow */
+
+    /* --- Transitions for smooth effects --- */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --- Hover State --- */
+select:hover {
+    border-color: #ffffff; /* Slightly darker border on hover */
+}
+
+/* --- Focus State (The Green Edge on Choosing) --- */
+select:focus {
+    border-color: #4CAF50; /* Green border when focused/chosen */
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.4); /* Green glow effect */
+}
+
+/* --- Disabled State (Optional) --- */
+select:disabled {
+    background-color: white;
+    cursor: not-allowed;
+    border-color: #bbb;
+    color: white;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23888' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E"); /* Faded arrow */
+}
+
+/* --- Style for options (less control here) --- */
+/* Options inside the dropdown list itself are harder to style consistently across browsers */
+/* You might only be able to change basic font styles, but not background-color or border-radius */
+/* For full control over options, you would need to build a custom dropdown component with JavaScript */
+
+.order-summary {
+    /* border: 2px dashed palevioletred; */
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding-bottom: 20px;
+}
+
+.order-info {
+    font-family: 'Ubuntu';    
+    width: 100%;
+    padding: 20px;
+    margin: 1px;
+    background-color: whitesmoke;    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.order-info-heading {        
+    /* border: 1px solid red; */
+    font-family: 'Ubuntu';
+    font-size: 15px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.order-display {
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-grow: 1;
+}
+
+
+.button-container {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin: auto;
+}
+
+/* --- Checkout Button Styling --- */
+.checkout-button {
+    /* Background and Text Color */
+    background-color: #28a745; /* A standard, pleasant green */
+    color: white;             /* White text */
+
+    /* Padding and Size */
+    padding: 10px 30px;       /* Top/bottom and left/right padding */
+    
+    /* Border and Shape */
+    border: none;             /* Remove default button border */
+    border-radius: 10px;      /* Significantly rounded corners (half of height for capsule shape) */
+    
+    /* Font and Text */
+    font-size: 1.1em;         /* Slightly larger text */
+    font-weight: bold;        /* Bold text */
+    text-align: center;
+    text-transform: uppercase; /* Ensures text is always uppercase */
+
+    /* Interaction */
+    cursor: pointer;          /* Indicates it's clickable */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease; /* Smooth hover effects */
+    
+}
+
+/* Hover Effect */
+.checkout-button:hover {
+    background-color: #218838; /* Darker green on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4); /* Green shadow on hover */
+}
+
+/* Active (Click) Effect */
+.checkout-button:active {
+    background-color: #1e7e34; /* Even darker green when clicked */
+    transform: translateY(0);  /* "Press down" effect */
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3); /* Smaller shadow when pressed */
+}
+
+/* Focus Effect (for keyboard navigation) */
+.checkout-button:focus {
+    outline: none; /* Remove default browser focus outline */
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.6); /* Green glow on focus */
+}
+
+.total-payment {
+    font-family: 'Ubuntu';
+    font-size: 30px;
+    font-weight: 1000;
+    color: #4CAF50;
+}
+
+
+.input-container {
+    margin: 15px 0; /* Space between input fields */
+    display: flex;
+    flex-direction: column;
+    border: 2px solid #ccc; /* Default border color (gray) */
+    border-radius: 5px;     /* Adjust this value for more or less roundness */
+    /* width: 300px; Example width for the input group */
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 1em;
+    /* --- Remove default focus outline --- */
+    outline: none; 
+}
+
+.input-container label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+    font-size: 0.95em;
+}
+
+/* --- Custom Button Styling --- */
+.custom-button {
+    /* Background and Text Color */
+    background-color: white;     /* White background */
+    color: #28a745;              /* Green text color (matching border) */
+
+    /* Padding and Size */
+    padding: 10px 20px;          /* Vertical and horizontal padding */
+    
+    /* Border and Shape */
+    border: 2px solid #28a745;   /* 2px solid green border */
+    border-radius: 8px;          /* Rounded corners */
+
+    /* Font and Text */
+    font-size: 1.1em;            /* Slightly larger font size */
+    font-weight: bold;           /* Bold text */
+    text-align: center;
+    text-decoration: none;       /* Remove underline if it were a link */
+
+    /* Cursor and Interaction */
+    cursor: pointer;             /* Indicate it's clickable */
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
